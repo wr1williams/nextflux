@@ -74,7 +74,7 @@ export default function AI() {
               content: "hi",
             },
           ],
-          max_tokens: 1,
+          max_completion_tokens: 1,
         }),
       });
       if (!res.ok) {
