@@ -96,7 +96,7 @@ export const summarizeArticleStream = async (article, { onChunk, onDone, onError
           },
         ],
         max_completion_tokens: 8000,
-        reasoning_effort: "none",
+        reasoning_effort: "low",
         temperature: 0.3,
       }),
     });
