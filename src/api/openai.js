@@ -95,7 +95,7 @@ export const summarizeArticleStream = async (article, { onChunk, onDone, onError
             content: `Please summarize this article:\n\nTitle: ${title}\n\n${plainText.slice(0, 8000)}`,
           },
         ],
-        max_tokens: 2000,
+        max_completion_tokens: 2000,
         temperature: 0.3,
       }),
     });
